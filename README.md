@@ -55,6 +55,10 @@ Program ini mengimplementasikan model Perceptron berlayer tunggal untuk menyeles
 - Grafik **Decision Boundary** ditampilkan setiap epoch menggunakan `matplotlib`.
 - Hasil perhitungan lengkap (bobot, bias, error tiap iterasi) tersimpan di file **`HasilPerceptron.txt`**.
 
+#### f. Contoh Output Grafik Perceptron
+
+![Output Grafik Perceptron](outputgrafik1.jpeg)
+
 ---
 
 ### 2. Studi Kasus 2 — Masalah XOR dengan Backpropagation (`Backpropagation.py` & `Backpropagation_xor.py`)
@@ -120,6 +124,10 @@ Program ini mengimplementasikan model Backpropagation multi-layer untuk menyeles
 - Grafik **penurunan SSE setiap epoch** ditampilkan menggunakan `matplotlib`.
 - Hasil perhitungan lengkap (forward & backward propagation tiap data, bobot baru, SSE) tersimpan di file **`hasilBackpropagation.txt`**.
 
+#### g. Contoh Output Grafik Backpropagation
+
+![Output Grafik Backpropagation](outputgrafik2.jpeg)
+
 ---
 
 ### 3. Fungsi Aktivasi yang Digunakan
@@ -152,6 +160,8 @@ Digunakan untuk menampilkan visualisasi grafik, yaitu:
 | `Perceptron_or.py` | File eksekusi — inisialisasi data OR dan pemanggilan model Perceptron |
 | `Backpropagation.py` | Definisi kelas Backpropagation beserta seluruh fungsinya |
 | `Backpropagation_xor.py` | File eksekusi — inisialisasi data XOR dan pemanggilan model Backpropagation |
+| `outputgrafik1.jpeg` | Contoh output grafik Decision Boundary hasil pelatihan Perceptron |
+| `outputgrafik2.jpeg` | Contoh output grafik penurunan SSE hasil pelatihan Backpropagation |
 | `HasilPerceptron.txt` | File output hasil perhitungan Perceptron (dibuat otomatis saat program dijalankan) |
 | `hasilBackpropagation.txt` | File output hasil perhitungan Backpropagation (dibuat otomatis saat program dijalankan) |
 
