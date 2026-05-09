@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Output files (dibuat otomatis saat program dijalankan)
+HasilPerceptron.txt
+hasilBackpropagation.txt
+
+# IDE
+.vscode/
+.idea/
